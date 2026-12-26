@@ -1,0 +1,10 @@
+{
+  "ics_url": "https://calendar.google.com/calendar/ical/YOUR_CALENDAR_ID/private-YOUR_SECRET_KEY/basic.ics",
+  "owner_email": "you@example.com",
+  "timezone": "Pacific/Auckland",
+  "summary_hour": 9,
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "whatsapp_phone": "",
+  "callmebot_key": ""
+}

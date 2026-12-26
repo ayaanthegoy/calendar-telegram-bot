@@ -1,0 +1,17 @@
+{
+  "name": "calendar-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reads a Google Calendar (private iCal link) and sends call reminders to Telegram and/or WhatsApp.",
+  "scripts": {
+    "build": "esbuild src/calendar-bot.mjs --bundle --platform=node --target=node20 --format=esm --outfile=dist/calendar-bot.mjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "ical-expander": "3.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
